@@ -1,0 +1,3022 @@
+[
+  {
+    "node_id": "SEG_001_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 45.0,
+    "status": "FAIL",
+    "evidence": "BIM 45.0mm < 기준 50.0mm",
+    "station": "STA 0+000~0+100"
+  },
+  {
+    "node_id": "SEG_001_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 0+000~0+100"
+  },
+  {
+    "node_id": "SEG_001_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 0+000~0+100"
+  },
+  {
+    "node_id": "SEG_002_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 0+100~0+200"
+  },
+  {
+    "node_id": "SEG_002_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 50.0,
+    "status": "FAIL",
+    "evidence": "BIM 50.0mm < 기준 60.0mm",
+    "station": "STA 0+100~0+200"
+  },
+  {
+    "node_id": "SEG_002_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 0+100~0+200"
+  },
+  {
+    "node_id": "SEG_003_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 0+200~0+300"
+  },
+  {
+    "node_id": "SEG_003_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 0+200~0+300"
+  },
+  {
+    "node_id": "SEG_003_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 142.0,
+    "status": "FAIL",
+    "evidence": "BIM 142.0mm < 기준 150.0mm",
+    "station": "STA 0+200~0+300"
+  },
+  {
+    "node_id": "SEG_004_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 45.0,
+    "status": "FAIL",
+    "evidence": "BIM 45.0mm < 기준 50.0mm",
+    "station": "STA 0+300~0+400"
+  },
+  {
+    "node_id": "SEG_004_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 0+300~0+400"
+  },
+  {
+    "node_id": "SEG_004_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 0+300~0+400"
+  },
+  {
+    "node_id": "SEG_005_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 0+400~0+500"
+  },
+  {
+    "node_id": "SEG_005_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 55.0,
+    "status": "FAIL",
+    "evidence": "BIM 55.0mm < 기준 60.0mm",
+    "station": "STA 0+400~0+500"
+  },
+  {
+    "node_id": "SEG_005_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 0+400~0+500"
+  },
+  {
+    "node_id": "SEG_006_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 0+500~0+600"
+  },
+  {
+    "node_id": "SEG_006_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 0+500~0+600"
+  },
+  {
+    "node_id": "SEG_006_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 142.0,
+    "status": "FAIL",
+    "evidence": "BIM 142.0mm < 기준 150.0mm",
+    "station": "STA 0+500~0+600"
+  },
+  {
+    "node_id": "SEG_007_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 45.0,
+    "status": "FAIL",
+    "evidence": "BIM 45.0mm < 기준 50.0mm",
+    "station": "STA 0+600~0+700"
+  },
+  {
+    "node_id": "SEG_007_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 0+600~0+700"
+  },
+  {
+    "node_id": "SEG_007_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 0+600~0+700"
+  },
+  {
+    "node_id": "SEG_008_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 0+700~0+800"
+  },
+  {
+    "node_id": "SEG_008_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 52.0,
+    "status": "FAIL",
+    "evidence": "BIM 52.0mm < 기준 60.0mm",
+    "station": "STA 0+700~0+800"
+  },
+  {
+    "node_id": "SEG_008_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 0+700~0+800"
+  },
+  {
+    "node_id": "SEG_009_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 0+800~0+900"
+  },
+  {
+    "node_id": "SEG_009_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 0+800~0+900"
+  },
+  {
+    "node_id": "SEG_009_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 140.0,
+    "status": "FAIL",
+    "evidence": "BIM 140.0mm < 기준 150.0mm",
+    "station": "STA 0+800~0+900"
+  },
+  {
+    "node_id": "SEG_010_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 40.0,
+    "status": "FAIL",
+    "evidence": "BIM 40.0mm < 기준 50.0mm",
+    "station": "STA 0+900~1+000"
+  },
+  {
+    "node_id": "SEG_010_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 0+900~1+000"
+  },
+  {
+    "node_id": "SEG_010_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 0+900~1+000"
+  },
+  {
+    "node_id": "SEG_011_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 1+000~1+100"
+  },
+  {
+    "node_id": "SEG_011_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 1+000~1+100"
+  },
+  {
+    "node_id": "SEG_011_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 1+000~1+100"
+  },
+  {
+    "node_id": "SEG_012_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 1+100~1+200"
+  },
+  {
+    "node_id": "SEG_012_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 1+100~1+200"
+  },
+  {
+    "node_id": "SEG_012_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 1+100~1+200"
+  },
+  {
+    "node_id": "SEG_013_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 1+200~1+300"
+  },
+  {
+    "node_id": "SEG_013_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 1+200~1+300"
+  },
+  {
+    "node_id": "SEG_013_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 1+200~1+300"
+  },
+  {
+    "node_id": "SEG_014_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 1+300~1+400"
+  },
+  {
+    "node_id": "SEG_014_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 1+300~1+400"
+  },
+  {
+    "node_id": "SEG_014_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 1+300~1+400"
+  },
+  {
+    "node_id": "SEG_015_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 1+400~1+500"
+  },
+  {
+    "node_id": "SEG_015_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 1+400~1+500"
+  },
+  {
+    "node_id": "SEG_015_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 1+400~1+500"
+  },
+  {
+    "node_id": "SEG_016_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "MOD_ASPHALT_SURFACE_THK",
+    "match_score": 0.546,
+    "bim_value": 52.0,
+    "status": "PASS",
+    "evidence": "BIM 52.0mm ≥ 기준 50.0mm",
+    "station": "STA 1+500~1+600"
+  },
+  {
+    "node_id": "SEG_016_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 1+500~1+600"
+  },
+  {
+    "node_id": "SEG_016_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 1+500~1+600"
+  },
+  {
+    "node_id": "SEG_017_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "MOD_ASPHALT_SURFACE_THK",
+    "match_score": 0.546,
+    "bim_value": 52.0,
+    "status": "PASS",
+    "evidence": "BIM 52.0mm ≥ 기준 50.0mm",
+    "station": "STA 1+600~1+700"
+  },
+  {
+    "node_id": "SEG_017_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 1+600~1+700"
+  },
+  {
+    "node_id": "SEG_017_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 1+600~1+700"
+  },
+  {
+    "node_id": "SEG_018_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "MOD_ASPHALT_SURFACE_THK",
+    "match_score": 0.546,
+    "bim_value": 52.0,
+    "status": "PASS",
+    "evidence": "BIM 52.0mm ≥ 기준 50.0mm",
+    "station": "STA 1+700~1+800"
+  },
+  {
+    "node_id": "SEG_018_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 1+700~1+800"
+  },
+  {
+    "node_id": "SEG_018_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 1+700~1+800"
+  },
+  {
+    "node_id": "SEG_019_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "MOD_ASPHALT_SURFACE_THK",
+    "match_score": 0.546,
+    "bim_value": 52.0,
+    "status": "PASS",
+    "evidence": "BIM 52.0mm ≥ 기준 50.0mm",
+    "station": "STA 1+800~1+900"
+  },
+  {
+    "node_id": "SEG_019_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 1+800~1+900"
+  },
+  {
+    "node_id": "SEG_019_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 1+800~1+900"
+  },
+  {
+    "node_id": "SEG_020_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "MOD_ASPHALT_SURFACE_THK",
+    "match_score": 0.546,
+    "bim_value": 52.0,
+    "status": "PASS",
+    "evidence": "BIM 52.0mm ≥ 기준 50.0mm",
+    "station": "STA 1+900~2+000"
+  },
+  {
+    "node_id": "SEG_020_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 1+900~2+000"
+  },
+  {
+    "node_id": "SEG_020_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 1+900~2+000"
+  },
+  {
+    "node_id": "SEG_021_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 2+000~2+100"
+  },
+  {
+    "node_id": "SEG_021_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 2+000~2+100"
+  },
+  {
+    "node_id": "SEG_021_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 2+000~2+100"
+  },
+  {
+    "node_id": "SEG_022_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 2+100~2+200"
+  },
+  {
+    "node_id": "SEG_022_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 2+100~2+200"
+  },
+  {
+    "node_id": "SEG_022_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 2+100~2+200"
+  },
+  {
+    "node_id": "SEG_023_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 2+200~2+300"
+  },
+  {
+    "node_id": "SEG_023_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 2+200~2+300"
+  },
+  {
+    "node_id": "SEG_023_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 2+200~2+300"
+  },
+  {
+    "node_id": "SEG_024_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 2+300~2+400"
+  },
+  {
+    "node_id": "SEG_024_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 2+300~2+400"
+  },
+  {
+    "node_id": "SEG_024_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 2+300~2+400"
+  },
+  {
+    "node_id": "SEG_025_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 2+400~2+500"
+  },
+  {
+    "node_id": "SEG_025_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 2+400~2+500"
+  },
+  {
+    "node_id": "SEG_025_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 2+400~2+500"
+  },
+  {
+    "node_id": "SEG_026_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 2+500~2+600"
+  },
+  {
+    "node_id": "SEG_026_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 2+500~2+600"
+  },
+  {
+    "node_id": "SEG_026_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 2+500~2+600"
+  },
+  {
+    "node_id": "SEG_027_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 2+600~2+700"
+  },
+  {
+    "node_id": "SEG_027_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 2+600~2+700"
+  },
+  {
+    "node_id": "SEG_027_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 2+600~2+700"
+  },
+  {
+    "node_id": "SEG_028_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 2+700~2+800"
+  },
+  {
+    "node_id": "SEG_028_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 2+700~2+800"
+  },
+  {
+    "node_id": "SEG_028_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 2+700~2+800"
+  },
+  {
+    "node_id": "SEG_029_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 2+800~2+900"
+  },
+  {
+    "node_id": "SEG_029_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 2+800~2+900"
+  },
+  {
+    "node_id": "SEG_029_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 2+800~2+900"
+  },
+  {
+    "node_id": "SEG_030_표층",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 53.0,
+    "status": "PASS",
+    "evidence": "BIM 53.0mm ≥ 기준 50.0mm",
+    "station": "STA 2+900~3+000"
+  },
+  {
+    "node_id": "SEG_030_중간층",
+    "rule": {
+      "item": "pavement_binder_thickness",
+      "condition": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "중간층 두께",
+      "match_term": "중간층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "중간층의 두께는 60mm 이상이어야 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.757,
+    "bim_value": 65.0,
+    "status": "PASS",
+    "evidence": "BIM 65.0mm ≥ 기준 60.0mm",
+    "station": "STA 2+900~3+000"
+  },
+  {
+    "node_id": "SEG_030_기층",
+    "rule": {
+      "item": "pavement_base_thickness",
+      "condition": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "기층 두께",
+      "match_term": "기층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "기층의 두께는 150mm 이상으로 한다."
+    },
+    "matched_property": "두께_mm",
+    "match_score": 0.731,
+    "bim_value": 160.0,
+    "status": "PASS",
+    "evidence": "BIM 160.0mm ≥ 기준 150.0mm",
+    "station": "STA 2+900~3+000"
+  },
+  {
+    "node_id": "SEG_030_불명",
+    "rule": {
+      "item": "pavement_surface_thickness",
+      "condition": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "unit": "mm",
+      "target_term": "개질 아스팔트(SMA) 표층 두께",
+      "match_term": "표층 두께",
+      "source_clause": "KCS 44 50 05",
+      "raw_text": "개질 아스팔트(SMA) 표층의 두께는 50mm 이상이어야 한다."
+    },
+    "matched_property": "UNDEF_LAYER_X1",
+    "match_score": 0.0,
+    "bim_value": 48.0,
+    "status": "REVIEW",
+    "evidence": "속성 'UNDEF_LAYER_X1' 의 시방서 조항 매칭 신뢰도 부족(유사도 0.0)",
+    "station": "STA 2+900~3+000"
+  },
+  {
+    "node_id": "SEG_001",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 3.3,
+    "status": "PASS",
+    "evidence": "BIM 3.3% ≤ 기준 8.0%",
+    "station": "STA 0+000~0+100"
+  },
+  {
+    "node_id": "SEG_001",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.65,
+    "status": "PASS",
+    "evidence": "BIM 1.65% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 0+000~0+100"
+  },
+  {
+    "node_id": "SEG_002",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 2.3,
+    "status": "PASS",
+    "evidence": "BIM 2.3% ≤ 기준 8.0%",
+    "station": "STA 0+100~0+200"
+  },
+  {
+    "node_id": "SEG_002",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.76,
+    "status": "PASS",
+    "evidence": "BIM 1.76% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 0+100~0+200"
+  },
+  {
+    "node_id": "SEG_003",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 4.3,
+    "status": "PASS",
+    "evidence": "BIM 4.3% ≤ 기준 8.0%",
+    "station": "STA 0+200~0+300"
+  },
+  {
+    "node_id": "SEG_003",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.87,
+    "status": "PASS",
+    "evidence": "BIM 1.87% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 0+200~0+300"
+  },
+  {
+    "node_id": "SEG_004",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 2.1,
+    "status": "PASS",
+    "evidence": "BIM 2.1% ≤ 기준 8.0%",
+    "station": "STA 0+300~0+400"
+  },
+  {
+    "node_id": "SEG_004",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.73,
+    "status": "PASS",
+    "evidence": "BIM 1.73% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 0+300~0+400"
+  },
+  {
+    "node_id": "SEG_005",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 3.0,
+    "status": "PASS",
+    "evidence": "BIM 3.0% ≤ 기준 8.0%",
+    "station": "STA 0+400~0+500"
+  },
+  {
+    "node_id": "SEG_005",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.77,
+    "status": "PASS",
+    "evidence": "BIM 1.77% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 0+400~0+500"
+  },
+  {
+    "node_id": "SEG_006",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 5.3,
+    "status": "PASS",
+    "evidence": "BIM 5.3% ≤ 기준 8.0%",
+    "station": "STA 0+500~0+600"
+  },
+  {
+    "node_id": "SEG_006",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.64,
+    "status": "PASS",
+    "evidence": "BIM 1.64% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 0+500~0+600"
+  },
+  {
+    "node_id": "SEG_007",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 4.5,
+    "status": "PASS",
+    "evidence": "BIM 4.5% ≤ 기준 8.0%",
+    "station": "STA 0+600~0+700"
+  },
+  {
+    "node_id": "SEG_007",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.77,
+    "status": "PASS",
+    "evidence": "BIM 1.77% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 0+600~0+700"
+  },
+  {
+    "node_id": "SEG_008",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 4.3,
+    "status": "PASS",
+    "evidence": "BIM 4.3% ≤ 기준 8.0%",
+    "station": "STA 0+700~0+800"
+  },
+  {
+    "node_id": "SEG_008",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.72,
+    "status": "PASS",
+    "evidence": "BIM 1.72% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 0+700~0+800"
+  },
+  {
+    "node_id": "SEG_009",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 2.2,
+    "status": "PASS",
+    "evidence": "BIM 2.2% ≤ 기준 8.0%",
+    "station": "STA 0+800~0+900"
+  },
+  {
+    "node_id": "SEG_009",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.86,
+    "status": "PASS",
+    "evidence": "BIM 1.86% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 0+800~0+900"
+  },
+  {
+    "node_id": "SEG_010",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 3.7,
+    "status": "PASS",
+    "evidence": "BIM 3.7% ≤ 기준 8.0%",
+    "station": "STA 0+900~1+000"
+  },
+  {
+    "node_id": "SEG_010",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.76,
+    "status": "PASS",
+    "evidence": "BIM 1.76% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 0+900~1+000"
+  },
+  {
+    "node_id": "SEG_011",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 8.7,
+    "status": "FAIL",
+    "evidence": "BIM 8.7% > 기준 8.0%",
+    "station": "STA 1+000~1+100"
+  },
+  {
+    "node_id": "SEG_011",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.8,
+    "status": "PASS",
+    "evidence": "BIM 1.8% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 1+000~1+100"
+  },
+  {
+    "node_id": "SEG_012",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 8.7,
+    "status": "FAIL",
+    "evidence": "BIM 8.7% > 기준 8.0%",
+    "station": "STA 1+100~1+200"
+  },
+  {
+    "node_id": "SEG_012",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.66,
+    "status": "PASS",
+    "evidence": "BIM 1.66% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 1+100~1+200"
+  },
+  {
+    "node_id": "SEG_013",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 9.7,
+    "status": "FAIL",
+    "evidence": "BIM 9.7% > 기준 8.0%",
+    "station": "STA 1+200~1+300"
+  },
+  {
+    "node_id": "SEG_013",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.77,
+    "status": "PASS",
+    "evidence": "BIM 1.77% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 1+200~1+300"
+  },
+  {
+    "node_id": "SEG_014",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 10.1,
+    "status": "FAIL",
+    "evidence": "BIM 10.1% > 기준 8.0%",
+    "station": "STA 1+300~1+400"
+  },
+  {
+    "node_id": "SEG_014",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.76,
+    "status": "PASS",
+    "evidence": "BIM 1.76% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 1+300~1+400"
+  },
+  {
+    "node_id": "SEG_015",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 9.2,
+    "status": "FAIL",
+    "evidence": "BIM 9.2% > 기준 8.0%",
+    "station": "STA 1+400~1+500"
+  },
+  {
+    "node_id": "SEG_015",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.88,
+    "status": "PASS",
+    "evidence": "BIM 1.88% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 1+400~1+500"
+  },
+  {
+    "node_id": "SEG_016",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 3.0,
+    "status": "PASS",
+    "evidence": "BIM 3.0% ≤ 기준 8.0%",
+    "station": "STA 1+500~1+600"
+  },
+  {
+    "node_id": "SEG_016",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.65,
+    "status": "PASS",
+    "evidence": "BIM 1.65% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 1+500~1+600"
+  },
+  {
+    "node_id": "SEG_017",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 5.1,
+    "status": "PASS",
+    "evidence": "BIM 5.1% ≤ 기준 8.0%",
+    "station": "STA 1+600~1+700"
+  },
+  {
+    "node_id": "SEG_017",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.62,
+    "status": "PASS",
+    "evidence": "BIM 1.62% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 1+600~1+700"
+  },
+  {
+    "node_id": "SEG_018",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 3.2,
+    "status": "PASS",
+    "evidence": "BIM 3.2% ≤ 기준 8.0%",
+    "station": "STA 1+700~1+800"
+  },
+  {
+    "node_id": "SEG_018",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.75,
+    "status": "PASS",
+    "evidence": "BIM 1.75% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 1+700~1+800"
+  },
+  {
+    "node_id": "SEG_019",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 3.4,
+    "status": "PASS",
+    "evidence": "BIM 3.4% ≤ 기준 8.0%",
+    "station": "STA 1+800~1+900"
+  },
+  {
+    "node_id": "SEG_019",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.73,
+    "status": "PASS",
+    "evidence": "BIM 1.73% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 1+800~1+900"
+  },
+  {
+    "node_id": "SEG_020",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 4.4,
+    "status": "PASS",
+    "evidence": "BIM 4.4% ≤ 기준 8.0%",
+    "station": "STA 1+900~2+000"
+  },
+  {
+    "node_id": "SEG_020",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.62,
+    "status": "PASS",
+    "evidence": "BIM 1.62% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 1+900~2+000"
+  },
+  {
+    "node_id": "SEG_021",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 4.0,
+    "status": "PASS",
+    "evidence": "BIM 4.0% ≤ 기준 8.0%",
+    "station": "STA 2+000~2+100"
+  },
+  {
+    "node_id": "SEG_021",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.65,
+    "status": "PASS",
+    "evidence": "BIM 1.65% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 2+000~2+100"
+  },
+  {
+    "node_id": "SEG_022",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 3.4,
+    "status": "PASS",
+    "evidence": "BIM 3.4% ≤ 기준 8.0%",
+    "station": "STA 2+100~2+200"
+  },
+  {
+    "node_id": "SEG_022",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.88,
+    "status": "PASS",
+    "evidence": "BIM 1.88% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 2+100~2+200"
+  },
+  {
+    "node_id": "SEG_023",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 3.7,
+    "status": "PASS",
+    "evidence": "BIM 3.7% ≤ 기준 8.0%",
+    "station": "STA 2+200~2+300"
+  },
+  {
+    "node_id": "SEG_023",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.89,
+    "status": "PASS",
+    "evidence": "BIM 1.89% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 2+200~2+300"
+  },
+  {
+    "node_id": "SEG_024",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 2.3,
+    "status": "PASS",
+    "evidence": "BIM 2.3% ≤ 기준 8.0%",
+    "station": "STA 2+300~2+400"
+  },
+  {
+    "node_id": "SEG_024",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.77,
+    "status": "PASS",
+    "evidence": "BIM 1.77% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 2+300~2+400"
+  },
+  {
+    "node_id": "SEG_025",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 5.2,
+    "status": "PASS",
+    "evidence": "BIM 5.2% ≤ 기준 8.0%",
+    "station": "STA 2+400~2+500"
+  },
+  {
+    "node_id": "SEG_025",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.85,
+    "status": "PASS",
+    "evidence": "BIM 1.85% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 2+400~2+500"
+  },
+  {
+    "node_id": "SEG_026",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 3.4,
+    "status": "PASS",
+    "evidence": "BIM 3.4% ≤ 기준 8.0%",
+    "station": "STA 2+500~2+600"
+  },
+  {
+    "node_id": "SEG_026",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.71,
+    "status": "PASS",
+    "evidence": "BIM 1.71% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 2+500~2+600"
+  },
+  {
+    "node_id": "SEG_027",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 4.0,
+    "status": "PASS",
+    "evidence": "BIM 4.0% ≤ 기준 8.0%",
+    "station": "STA 2+600~2+700"
+  },
+  {
+    "node_id": "SEG_027",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.84,
+    "status": "PASS",
+    "evidence": "BIM 1.84% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 2+600~2+700"
+  },
+  {
+    "node_id": "SEG_028",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 2.3,
+    "status": "PASS",
+    "evidence": "BIM 2.3% ≤ 기준 8.0%",
+    "station": "STA 2+700~2+800"
+  },
+  {
+    "node_id": "SEG_028",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.63,
+    "status": "PASS",
+    "evidence": "BIM 1.63% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 2+700~2+800"
+  },
+  {
+    "node_id": "SEG_029",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 3.1,
+    "status": "PASS",
+    "evidence": "BIM 3.1% ≤ 기준 8.0%",
+    "station": "STA 2+800~2+900"
+  },
+  {
+    "node_id": "SEG_029",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.81,
+    "status": "PASS",
+    "evidence": "BIM 1.81% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 2+800~2+900"
+  },
+  {
+    "node_id": "SEG_030",
+    "rule": {
+      "item": "road_longitudinal_grade",
+      "condition": "<=",
+      "value": 8.0,
+      "value_max": null,
+      "unit": "%",
+      "target_term": "종단경사",
+      "match_term": "종단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "도로의 최대 종단경사는 8% 이하로 한다."
+    },
+    "matched_property": "종단경사_%",
+    "match_score": 0.72,
+    "bim_value": 2.3,
+    "status": "PASS",
+    "evidence": "BIM 2.3% ≤ 기준 8.0%",
+    "station": "STA 2+900~3+000"
+  },
+  {
+    "node_id": "SEG_030",
+    "rule": {
+      "item": "road_cross_slope",
+      "condition": "range",
+      "value": 1.5,
+      "value_max": 2.0,
+      "unit": "%",
+      "target_term": "횡단경사",
+      "match_term": "횡단경사",
+      "source_clause": "KDS 44 30 00",
+      "raw_text": "횡단경사는 1.5% 이상 2.0% 이하로 설치한다."
+    },
+    "matched_property": "횡단경사_%",
+    "match_score": 0.72,
+    "bim_value": 1.82,
+    "status": "PASS",
+    "evidence": "BIM 1.82% ∈ 허용범위 [1.5, 2.0]%",
+    "station": "STA 2+900~3+000"
+  }
+]

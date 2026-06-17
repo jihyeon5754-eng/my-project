@@ -1,0 +1,1768 @@
+{
+  "project": "대산당진 시험구간",
+  "schema": "IFC4X3",
+  "road_length_m": 3000,
+  "nodes": [
+    {
+      "id": "SEG_001",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 0,
+        "station_end": 100,
+        "종단경사_%": 3.3,
+        "횡단경사_%": 1.65
+      }
+    },
+    {
+      "id": "SEG_001_표층",
+      "type": "Course",
+      "parent": "SEG_001",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 45,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_001_중간층",
+      "type": "Course",
+      "parent": "SEG_001",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_001_기층",
+      "type": "Course",
+      "parent": "SEG_001",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_002",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 100,
+        "station_end": 200,
+        "종단경사_%": 2.3,
+        "횡단경사_%": 1.76
+      }
+    },
+    {
+      "id": "SEG_002_표층",
+      "type": "Course",
+      "parent": "SEG_002",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_002_중간층",
+      "type": "Course",
+      "parent": "SEG_002",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 50,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_002_기층",
+      "type": "Course",
+      "parent": "SEG_002",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_003",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 200,
+        "station_end": 300,
+        "종단경사_%": 4.3,
+        "횡단경사_%": 1.87
+      }
+    },
+    {
+      "id": "SEG_003_표층",
+      "type": "Course",
+      "parent": "SEG_003",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_003_중간층",
+      "type": "Course",
+      "parent": "SEG_003",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_003_기층",
+      "type": "Course",
+      "parent": "SEG_003",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 142,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_004",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 300,
+        "station_end": 400,
+        "종단경사_%": 2.1,
+        "횡단경사_%": 1.73
+      }
+    },
+    {
+      "id": "SEG_004_표층",
+      "type": "Course",
+      "parent": "SEG_004",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 45,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_004_중간층",
+      "type": "Course",
+      "parent": "SEG_004",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_004_기층",
+      "type": "Course",
+      "parent": "SEG_004",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_005",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 400,
+        "station_end": 500,
+        "종단경사_%": 3.0,
+        "횡단경사_%": 1.77
+      }
+    },
+    {
+      "id": "SEG_005_표층",
+      "type": "Course",
+      "parent": "SEG_005",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_005_중간층",
+      "type": "Course",
+      "parent": "SEG_005",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 55,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_005_기층",
+      "type": "Course",
+      "parent": "SEG_005",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_006",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 500,
+        "station_end": 600,
+        "종단경사_%": 5.3,
+        "횡단경사_%": 1.64
+      }
+    },
+    {
+      "id": "SEG_006_표층",
+      "type": "Course",
+      "parent": "SEG_006",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_006_중간층",
+      "type": "Course",
+      "parent": "SEG_006",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_006_기층",
+      "type": "Course",
+      "parent": "SEG_006",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 142,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_007",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 600,
+        "station_end": 700,
+        "종단경사_%": 4.5,
+        "횡단경사_%": 1.77
+      }
+    },
+    {
+      "id": "SEG_007_표층",
+      "type": "Course",
+      "parent": "SEG_007",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 45,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_007_중간층",
+      "type": "Course",
+      "parent": "SEG_007",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_007_기층",
+      "type": "Course",
+      "parent": "SEG_007",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_008",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 700,
+        "station_end": 800,
+        "종단경사_%": 4.3,
+        "횡단경사_%": 1.72
+      }
+    },
+    {
+      "id": "SEG_008_표층",
+      "type": "Course",
+      "parent": "SEG_008",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_008_중간층",
+      "type": "Course",
+      "parent": "SEG_008",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 52,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_008_기층",
+      "type": "Course",
+      "parent": "SEG_008",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_009",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 800,
+        "station_end": 900,
+        "종단경사_%": 2.2,
+        "횡단경사_%": 1.86
+      }
+    },
+    {
+      "id": "SEG_009_표층",
+      "type": "Course",
+      "parent": "SEG_009",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_009_중간층",
+      "type": "Course",
+      "parent": "SEG_009",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_009_기층",
+      "type": "Course",
+      "parent": "SEG_009",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 140,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_010",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 900,
+        "station_end": 1000,
+        "종단경사_%": 3.7,
+        "횡단경사_%": 1.76
+      }
+    },
+    {
+      "id": "SEG_010_표층",
+      "type": "Course",
+      "parent": "SEG_010",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 40,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_010_중간층",
+      "type": "Course",
+      "parent": "SEG_010",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_010_기층",
+      "type": "Course",
+      "parent": "SEG_010",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_011",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 1000,
+        "station_end": 1100,
+        "종단경사_%": 8.7,
+        "횡단경사_%": 1.8
+      }
+    },
+    {
+      "id": "SEG_011_표층",
+      "type": "Course",
+      "parent": "SEG_011",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_011_중간층",
+      "type": "Course",
+      "parent": "SEG_011",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_011_기층",
+      "type": "Course",
+      "parent": "SEG_011",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_012",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 1100,
+        "station_end": 1200,
+        "종단경사_%": 8.7,
+        "횡단경사_%": 1.66
+      }
+    },
+    {
+      "id": "SEG_012_표층",
+      "type": "Course",
+      "parent": "SEG_012",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_012_중간층",
+      "type": "Course",
+      "parent": "SEG_012",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_012_기층",
+      "type": "Course",
+      "parent": "SEG_012",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_013",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 1200,
+        "station_end": 1300,
+        "종단경사_%": 9.7,
+        "횡단경사_%": 1.77
+      }
+    },
+    {
+      "id": "SEG_013_표층",
+      "type": "Course",
+      "parent": "SEG_013",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_013_중간층",
+      "type": "Course",
+      "parent": "SEG_013",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_013_기층",
+      "type": "Course",
+      "parent": "SEG_013",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_014",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 1300,
+        "station_end": 1400,
+        "종단경사_%": 10.1,
+        "횡단경사_%": 1.76
+      }
+    },
+    {
+      "id": "SEG_014_표층",
+      "type": "Course",
+      "parent": "SEG_014",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_014_중간층",
+      "type": "Course",
+      "parent": "SEG_014",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_014_기층",
+      "type": "Course",
+      "parent": "SEG_014",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_015",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 1400,
+        "station_end": 1500,
+        "종단경사_%": 9.2,
+        "횡단경사_%": 1.88
+      }
+    },
+    {
+      "id": "SEG_015_표층",
+      "type": "Course",
+      "parent": "SEG_015",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_015_중간층",
+      "type": "Course",
+      "parent": "SEG_015",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_015_기층",
+      "type": "Course",
+      "parent": "SEG_015",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_016",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 1500,
+        "station_end": 1600,
+        "종단경사_%": 3.0,
+        "횡단경사_%": 1.65
+      }
+    },
+    {
+      "id": "SEG_016_표층",
+      "type": "Course",
+      "parent": "SEG_016",
+      "properties": {
+        "MOD_ASPHALT_SURFACE_THK": 52
+      }
+    },
+    {
+      "id": "SEG_016_중간층",
+      "type": "Course",
+      "parent": "SEG_016",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_016_기층",
+      "type": "Course",
+      "parent": "SEG_016",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_017",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 1600,
+        "station_end": 1700,
+        "종단경사_%": 5.1,
+        "횡단경사_%": 1.62
+      }
+    },
+    {
+      "id": "SEG_017_표층",
+      "type": "Course",
+      "parent": "SEG_017",
+      "properties": {
+        "MOD_ASPHALT_SURFACE_THK": 52
+      }
+    },
+    {
+      "id": "SEG_017_중간층",
+      "type": "Course",
+      "parent": "SEG_017",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_017_기층",
+      "type": "Course",
+      "parent": "SEG_017",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_018",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 1700,
+        "station_end": 1800,
+        "종단경사_%": 3.2,
+        "횡단경사_%": 1.75
+      }
+    },
+    {
+      "id": "SEG_018_표층",
+      "type": "Course",
+      "parent": "SEG_018",
+      "properties": {
+        "MOD_ASPHALT_SURFACE_THK": 52
+      }
+    },
+    {
+      "id": "SEG_018_중간층",
+      "type": "Course",
+      "parent": "SEG_018",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_018_기층",
+      "type": "Course",
+      "parent": "SEG_018",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_019",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 1800,
+        "station_end": 1900,
+        "종단경사_%": 3.4,
+        "횡단경사_%": 1.73
+      }
+    },
+    {
+      "id": "SEG_019_표층",
+      "type": "Course",
+      "parent": "SEG_019",
+      "properties": {
+        "MOD_ASPHALT_SURFACE_THK": 52
+      }
+    },
+    {
+      "id": "SEG_019_중간층",
+      "type": "Course",
+      "parent": "SEG_019",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_019_기층",
+      "type": "Course",
+      "parent": "SEG_019",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_020",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 1900,
+        "station_end": 2000,
+        "종단경사_%": 4.4,
+        "횡단경사_%": 1.62
+      }
+    },
+    {
+      "id": "SEG_020_표층",
+      "type": "Course",
+      "parent": "SEG_020",
+      "properties": {
+        "MOD_ASPHALT_SURFACE_THK": 52
+      }
+    },
+    {
+      "id": "SEG_020_중간층",
+      "type": "Course",
+      "parent": "SEG_020",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_020_기층",
+      "type": "Course",
+      "parent": "SEG_020",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_021",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 2000,
+        "station_end": 2100,
+        "종단경사_%": 4.0,
+        "횡단경사_%": 1.65
+      }
+    },
+    {
+      "id": "SEG_021_표층",
+      "type": "Course",
+      "parent": "SEG_021",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_021_중간층",
+      "type": "Course",
+      "parent": "SEG_021",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_021_기층",
+      "type": "Course",
+      "parent": "SEG_021",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_022",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 2100,
+        "station_end": 2200,
+        "종단경사_%": 3.4,
+        "횡단경사_%": 1.88
+      }
+    },
+    {
+      "id": "SEG_022_표층",
+      "type": "Course",
+      "parent": "SEG_022",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_022_중간층",
+      "type": "Course",
+      "parent": "SEG_022",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_022_기층",
+      "type": "Course",
+      "parent": "SEG_022",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_023",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 2200,
+        "station_end": 2300,
+        "종단경사_%": 3.7,
+        "횡단경사_%": 1.89
+      }
+    },
+    {
+      "id": "SEG_023_표층",
+      "type": "Course",
+      "parent": "SEG_023",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_023_중간층",
+      "type": "Course",
+      "parent": "SEG_023",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_023_기층",
+      "type": "Course",
+      "parent": "SEG_023",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_024",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 2300,
+        "station_end": 2400,
+        "종단경사_%": 2.3,
+        "횡단경사_%": 1.77
+      }
+    },
+    {
+      "id": "SEG_024_표층",
+      "type": "Course",
+      "parent": "SEG_024",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_024_중간층",
+      "type": "Course",
+      "parent": "SEG_024",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_024_기층",
+      "type": "Course",
+      "parent": "SEG_024",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_025",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 2400,
+        "station_end": 2500,
+        "종단경사_%": 5.2,
+        "횡단경사_%": 1.85
+      }
+    },
+    {
+      "id": "SEG_025_표층",
+      "type": "Course",
+      "parent": "SEG_025",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_025_중간층",
+      "type": "Course",
+      "parent": "SEG_025",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_025_기층",
+      "type": "Course",
+      "parent": "SEG_025",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_026",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 2500,
+        "station_end": 2600,
+        "종단경사_%": 3.4,
+        "횡단경사_%": 1.71
+      }
+    },
+    {
+      "id": "SEG_026_표층",
+      "type": "Course",
+      "parent": "SEG_026",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_026_중간층",
+      "type": "Course",
+      "parent": "SEG_026",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_026_기층",
+      "type": "Course",
+      "parent": "SEG_026",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_027",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 2600,
+        "station_end": 2700,
+        "종단경사_%": 4.0,
+        "횡단경사_%": 1.84
+      }
+    },
+    {
+      "id": "SEG_027_표층",
+      "type": "Course",
+      "parent": "SEG_027",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_027_중간층",
+      "type": "Course",
+      "parent": "SEG_027",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_027_기층",
+      "type": "Course",
+      "parent": "SEG_027",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_028",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 2700,
+        "station_end": 2800,
+        "종단경사_%": 2.3,
+        "횡단경사_%": 1.63
+      }
+    },
+    {
+      "id": "SEG_028_표층",
+      "type": "Course",
+      "parent": "SEG_028",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_028_중간층",
+      "type": "Course",
+      "parent": "SEG_028",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_028_기층",
+      "type": "Course",
+      "parent": "SEG_028",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_029",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 2800,
+        "station_end": 2900,
+        "종단경사_%": 3.1,
+        "횡단경사_%": 1.81
+      }
+    },
+    {
+      "id": "SEG_029_표층",
+      "type": "Course",
+      "parent": "SEG_029",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_029_중간층",
+      "type": "Course",
+      "parent": "SEG_029",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_029_기층",
+      "type": "Course",
+      "parent": "SEG_029",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_030",
+      "type": "PavementSegment",
+      "properties": {
+        "station_start": 2900,
+        "station_end": 3000,
+        "종단경사_%": 2.3,
+        "횡단경사_%": 1.82
+      }
+    },
+    {
+      "id": "SEG_030_표층",
+      "type": "Course",
+      "parent": "SEG_030",
+      "properties": {
+        "course": "표층",
+        "두께_mm": 53,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_030_중간층",
+      "type": "Course",
+      "parent": "SEG_030",
+      "properties": {
+        "course": "중간층",
+        "두께_mm": 65,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "SEG_030_기층",
+      "type": "Course",
+      "parent": "SEG_030",
+      "properties": {
+        "course": "기층",
+        "두께_mm": 160,
+        "재료": "아스팔트"
+      }
+    },
+    {
+      "id": "EARTH_001",
+      "type": "EarthworkSegment",
+      "properties": {
+        "절토량_m3": 1134,
+        "성토량_m3": 1483
+      }
+    },
+    {
+      "id": "EARTH_002",
+      "type": "EarthworkSegment",
+      "properties": {
+        "절토량_m3": 1895,
+        "성토량_m3": 1212
+      }
+    },
+    {
+      "id": "EARTH_003",
+      "type": "EarthworkSegment",
+      "properties": {
+        "절토량_m3": 1082,
+        "성토량_m3": 1090
+      }
+    },
+    {
+      "id": "EARTH_004",
+      "type": "EarthworkSegment",
+      "properties": {
+        "절토량_m3": 1869,
+        "성토량_m3": 1010
+      }
+    },
+    {
+      "id": "EARTH_005",
+      "type": "EarthworkSegment",
+      "properties": {
+        "절토량_m3": 546,
+        "성토량_m3": 1245
+      }
+    },
+    {
+      "id": "EARTH_006",
+      "type": "EarthworkSegment",
+      "properties": {
+        "절토량_m3": 1227,
+        "성토량_m3": 644
+      }
+    },
+    {
+      "id": "EARTH_007",
+      "type": "EarthworkSegment",
+      "properties": {
+        "절토량_m3": 1751,
+        "성토량_m3": 539
+      }
+    },
+    {
+      "id": "EARTH_008",
+      "type": "EarthworkSegment",
+      "properties": {
+        "절토량_m3": 1511,
+        "성토량_m3": 420
+      }
+    },
+    {
+      "id": "DRAIN_001",
+      "type": "DrainageStructure",
+      "properties": {
+        "관경_mm": 600
+      }
+    },
+    {
+      "id": "DRAIN_002",
+      "type": "DrainageStructure",
+      "properties": {
+        "관경_mm": 800
+      }
+    },
+    {
+      "id": "DRAIN_003",
+      "type": "DrainageStructure",
+      "properties": {
+        "관경_mm": 600
+      }
+    },
+    {
+      "id": "DRAIN_004",
+      "type": "DrainageStructure",
+      "properties": {
+        "관경_mm": 1000
+      }
+    },
+    {
+      "id": "DRAIN_005",
+      "type": "DrainageStructure",
+      "properties": {
+        "관경_mm": 600
+      }
+    },
+    {
+      "id": "DRAIN_006",
+      "type": "DrainageStructure",
+      "properties": {
+        "관경_mm": 800
+      }
+    },
+    {
+      "id": "SEG_030_불명",
+      "type": "Course",
+      "parent": "SEG_030",
+      "properties": {
+        "UNDEF_LAYER_X1": 48
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "SEG_001",
+      "to": "SEG_001_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_001",
+      "to": "SEG_001_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_001",
+      "to": "SEG_001_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_002",
+      "to": "SEG_002_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_002",
+      "to": "SEG_002_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_002",
+      "to": "SEG_002_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_003",
+      "to": "SEG_003_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_003",
+      "to": "SEG_003_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_003",
+      "to": "SEG_003_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_004",
+      "to": "SEG_004_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_004",
+      "to": "SEG_004_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_004",
+      "to": "SEG_004_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_005",
+      "to": "SEG_005_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_005",
+      "to": "SEG_005_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_005",
+      "to": "SEG_005_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_006",
+      "to": "SEG_006_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_006",
+      "to": "SEG_006_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_006",
+      "to": "SEG_006_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_007",
+      "to": "SEG_007_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_007",
+      "to": "SEG_007_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_007",
+      "to": "SEG_007_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_008",
+      "to": "SEG_008_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_008",
+      "to": "SEG_008_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_008",
+      "to": "SEG_008_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_009",
+      "to": "SEG_009_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_009",
+      "to": "SEG_009_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_009",
+      "to": "SEG_009_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_010",
+      "to": "SEG_010_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_010",
+      "to": "SEG_010_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_010",
+      "to": "SEG_010_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_011",
+      "to": "SEG_011_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_011",
+      "to": "SEG_011_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_011",
+      "to": "SEG_011_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_012",
+      "to": "SEG_012_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_012",
+      "to": "SEG_012_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_012",
+      "to": "SEG_012_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_013",
+      "to": "SEG_013_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_013",
+      "to": "SEG_013_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_013",
+      "to": "SEG_013_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_014",
+      "to": "SEG_014_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_014",
+      "to": "SEG_014_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_014",
+      "to": "SEG_014_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_015",
+      "to": "SEG_015_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_015",
+      "to": "SEG_015_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_015",
+      "to": "SEG_015_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_016",
+      "to": "SEG_016_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_016",
+      "to": "SEG_016_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_016",
+      "to": "SEG_016_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_017",
+      "to": "SEG_017_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_017",
+      "to": "SEG_017_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_017",
+      "to": "SEG_017_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_018",
+      "to": "SEG_018_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_018",
+      "to": "SEG_018_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_018",
+      "to": "SEG_018_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_019",
+      "to": "SEG_019_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_019",
+      "to": "SEG_019_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_019",
+      "to": "SEG_019_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_020",
+      "to": "SEG_020_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_020",
+      "to": "SEG_020_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_020",
+      "to": "SEG_020_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_021",
+      "to": "SEG_021_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_021",
+      "to": "SEG_021_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_021",
+      "to": "SEG_021_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_022",
+      "to": "SEG_022_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_022",
+      "to": "SEG_022_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_022",
+      "to": "SEG_022_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_023",
+      "to": "SEG_023_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_023",
+      "to": "SEG_023_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_023",
+      "to": "SEG_023_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_024",
+      "to": "SEG_024_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_024",
+      "to": "SEG_024_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_024",
+      "to": "SEG_024_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_025",
+      "to": "SEG_025_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_025",
+      "to": "SEG_025_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_025",
+      "to": "SEG_025_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_026",
+      "to": "SEG_026_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_026",
+      "to": "SEG_026_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_026",
+      "to": "SEG_026_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_027",
+      "to": "SEG_027_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_027",
+      "to": "SEG_027_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_027",
+      "to": "SEG_027_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_028",
+      "to": "SEG_028_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_028",
+      "to": "SEG_028_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_028",
+      "to": "SEG_028_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_029",
+      "to": "SEG_029_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_029",
+      "to": "SEG_029_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_029",
+      "to": "SEG_029_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_030",
+      "to": "SEG_030_표층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_030",
+      "to": "SEG_030_중간층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_030",
+      "to": "SEG_030_기층",
+      "rel": "hasCourse"
+    },
+    {
+      "from": "SEG_030",
+      "to": "SEG_030_불명",
+      "rel": "hasCourse"
+    }
+  ]
+}
